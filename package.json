@@ -1,0 +1,12 @@
+{
+  "name": "shanwu-jinghun-lan",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "山屋惊魂 · 雾宅回声：局域网多人原创网页桌游",
+  "scripts": {
+    "start": "node build/app/server.mjs --port=4178 --host=0.0.0.0",
+    "test": "node build/tests/rules.test.mjs",
+    "verify": "node qa/verify.mjs"
+  }
+}
