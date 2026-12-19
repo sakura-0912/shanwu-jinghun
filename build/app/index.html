@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta
+      name="description"
+      content="山屋惊魂 · 雾宅回声：2–6 人局域网原创网页桌游，探索会生长的宅邸，在闹鬼阶段展开英雄与背叛者的对抗。"
+    />
+    <meta name="theme-color" content="#0d1118" />
+    <title>山屋惊魂 · 雾宅回声</title>
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="ambient" aria-hidden="true">
+      <div class="ambient__moon"></div>
+      <div class="ambient__fog ambient__fog--one"></div>
+      <div class="ambient__fog ambient__fog--two"></div>
+      <div class="ambient__grain"></div>
+    </div>
+
+    <section id="landing" class="screen landing" aria-labelledby="landingTitle">
+      <header class="landing__nav">
+        <a class="brand" href="./" aria-label="山屋惊魂 首页">
+          <span class="brand__seal" aria-hidden="true">
+            <svg viewBox="0 0 48 48"><path d="M24 7 9 21h6v19h18V21h6L24 7Zm-5 33V26h10v14H19Z" /></svg>
+          </span>
+          <span class="brand__text">
+            <strong>山屋惊魂</strong>
+            <small>雾宅回声</small>
+          </span>
+        </a>
+        <div class="landing__nav-meta">
+          <span class="meta-pill"><i></i> 局域网直连</span>
+          <button class="text-btn" type="button" data-action="help">
+            <span data-icon="book"></span> 玩法说明
+          </button>
+        </div>
+      </header>
+
+      <main class="landing__main">
+        <div class="landing__copy">
+          <span class="eyebrow"><i></i> 2–6 人 · 原创山屋探索桌游</span>
+          <h1 id="landingTitle">雾把门牌擦掉之前，<br /><em>先记住同伴的脸。</em></h1>
+          <p class="landing__lead">
+            宅邸会在每一步之后改变形状。翻开房间、触碰预兆，在守夜骰醒来之前多拿一件道具——因为闹鬼之后，持灯的人里会有一个不再站在你这边。
+          </p>
+          <div class="landing__features" aria-label="游戏特色">
+            <div>
+              <span class="feature__num">01</span>
+              <b>逐格生长的宅邸</b>
+              <small>每次推门都可能翻出全新房间</small>
+            </div>
+            <div>
+              <span class="feature__num">02</span>
+              <b>公开阵营的闹鬼剧本</b>
+              <small>两套原创目标，英雄与背叛者竞速</small>
+            </div>
+            <div>
+              <span class="feature__num">03</span>
+              <b>刷新也能回到座位</b>
+              <small>房间状态保存在房主电脑上</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="landing__entry">
+          <div class="house-silhouette" aria-hidden="true">
+            <svg viewBox="0 0 720 480" preserveAspectRatio="xMidYMax meet">
+              <defs>
+                <linearGradient id="houseTone" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#27303d" />
+                  <stop offset="1" stop-color="#0e131a" />
+                </linearGradient>
+                <radialGradient id="windowGlow">
+                  <stop offset="0" stop-color="#ffe6a0" />
+                  <stop offset="0.55" stop-color="#d49b3f" />
+                  <stop offset="1" stop-color="#5d321c" />
+                </radialGradient>
+              </defs>
+              <path d="M58 430h604" stroke="#45505e" stroke-width="2" />
+              <path d="M109 430V230l78-50v-47l36-27 34 21 42-27 49 29 35-20 77 53 34-25 84 76 22 34v163z" fill="url(#houseTone)" stroke="#68717d" stroke-width="2" />
+              <path d="M70 234 187 133l13 8-116 102zM302 170l117 65 13-4-118-70zM444 224l118-67 12 12-116 65z" fill="#18202a" stroke="#5b6673" />
+              <path d="M333 114V56h28v76M512 430V303h57v127" fill="#0d131a" stroke="#5b6673" stroke-width="2" />
+              <g fill="url(#windowGlow)">
+                <path d="M164 272h30v45h-30zM233 272h30v45h-30zM302 272h30v45h-30z" />
+                <path d="M160 363h34v50h-34zM224 363h34v50h-34zM288 363h34v50h-34z" />
+                <path d="M402 260h28v42h-28zM451 260h28v42h-28z" />
+              </g>
+              <g stroke="#291c17" stroke-width="3">
+                <path d="M179 272v45M248 272v45M317 272v45M177 363v50M241 363v50M305 363v50M416 260v42M465 260v42" />
+              </g>
+              <path d="M604 430V162" stroke="#4b5562" stroke-width="4" />
+              <path d="M564 168h80v44h-80z" fill="#111821" stroke="#606c79" stroke-width="2" />
+              <path d="M589 195h30v32h-30z" fill="url(#windowGlow)" opacity=".85" />
+              <circle cx="336" cy="56" r="6" fill="#d4a64a" />
+            </svg>
+          </div>
+
+          <div class="entry-card paper-card">
+            <span class="entry-card__tape" aria-hidden="true"></span>
+            <div class="entry-card__head">
+              <span class="wax-seal" aria-hidden="true">雾</span>
+              <div>
+                <small>今晚的访客名册</small>
+                <h2>推门，或者敲三下</h2>
+              </div>
+            </div>
+
+            <label class="field">
+              <span>你的称呼</span>
+              <input id="nameInput" type="text" maxlength="12" placeholder="例如：阿雾" autocomplete="nickname" />
+            </label>
+
+            <button id="createBtn" class="btn btn--primary btn--wide" type="button">
+              <span data-icon="door"></span>
+              <span><b>新建房间</b><small>由这台电脑担任房主与服务器</small></span>
+            </button>
+
+            <div class="entry-divider"><span>或者，加入朋友的房间</span></div>
+
+            <div class="join-row">
+              <label class="field field--code">
+                <span>四字房间码</span>
+                <input
+                  id="codeInput"
+                  type="text"
+                  maxlength="4"
+                  placeholder="ABCD"
+                  autocapitalize="characters"
+                  autocomplete="off"
+                  spellcheck="false"
+                />
+              </label>
+              <button id="joinBtn" class="btn btn--ink" type="button">
+                进入宅邸 <span data-icon="arrow"></span>
+              </button>
+            </div>
+
+            <p id="landingHint" class="entry-card__hint">
+              朋友与你连接同一个 Wi-Fi 后，打开房主分享的网址即可加入。
+            </p>
+          </div>
+
+          <div id="reconnectCard" class="reconnect-card hidden">
+            <div>
+              <small>发现上次离开的座位</small>
+              <b id="reconnectTitle">正在寻找房间…</b>
+            </div>
+            <button id="reconnectBtn" class="btn btn--small btn--ink" type="button">回到座位</button>
+            <button id="forgetBtn" class="text-btn" type="button">不是这个房间</button>
+          </div>
+        </div>
+      </main>
+
+      <footer class="landing__foot">
+        <span>原创非商业同人改编 · 与官方桌游作品无隶属关系</span>
+        <span>无需安装客户端 · 无需连接互联网</span>
+      </footer>
+    </section>
+
+    <section id="lobby" class="screen lobby hidden" aria-labelledby="lobbyTitle">
+      <header class="game-header lobby-header">
+        <div class="brand brand--compact">
+          <span class="brand__seal" aria-hidden="true">
+            <svg viewBox="0 0 48 48"><path d="M24 7 9 21h6v19h18V21h6L24 7Zm-5 33V26h10v14H19Z" /></svg>
+          </span>
+          <span class="brand__text"><strong>山屋惊魂</strong><small>访客大厅</small></span>
+        </div>
+        <div class="header-room">
+          <span class="header-label">房间码</span>
+          <button id="lobbyCode" class="room-code" type="button" data-action="copy-invite" title="复制邀请链接">----</button>
+          <button class="btn btn--ghost btn--small" type="button" data-action="copy-invite">
+            <span data-icon="copy"></span> 复制邀请
+          </button>
+        </div>
+        <div class="header-side">
+          <span id="lobbyConn" class="conn-pill"><i></i> 正在连接</span>
+          <button class="icon-btn" type="button" data-action="help" aria-label="玩法说明" title="玩法说明">
+            <span data-icon="book"></span>
+          </button>
+        </div>
+      </header>
+      <main id="lobbyContent" class="lobby-content"></main>
+    </section>
+
+    <section id="game" class="screen game hidden" aria-label="游戏桌面">
+      <header class="game-header">
+        <div class="brand brand--compact">
+          <span class="brand__seal" aria-hidden="true">
+            <svg viewBox="0 0 48 48"><path d="M24 7 9 21h6v19h18V21h6L24 7Zm-5 33V26h10v14H19Z" /></svg>
+          </span>
+          <span class="brand__text"><strong>山屋惊魂</strong><small>雾宅回声</small></span>
+        </div>
+        <div class="header-status">
+          <span id="phaseChip" class="phase-chip">探索阶段</span>
+          <span id="turnSummary" class="turn-summary">第 1 轮</span>
+        </div>
+        <div class="header-room">
+          <span class="header-label">房间</span>
+          <button id="gameCode" class="room-code room-code--small" type="button" data-action="copy-invite" title="复制邀请链接">----</button>
+          <button class="icon-btn" type="button" data-action="copy-invite" aria-label="复制邀请链接" title="复制邀请链接">
+            <span data-icon="copy"></span>
+          </button>
+        </div>
+        <div class="header-side">
+          <span id="gameConn" class="conn-pill"><i></i> 在线</span>
+          <button class="icon-btn" type="button" data-action="help" aria-label="玩法说明" title="玩法说明">
+            <span data-icon="book"></span>
+          </button>
+          <button class="icon-btn" type="button" data-action="audio" aria-label="开关声音" title="开关声音">
+            <span id="audioIcon" data-icon="sound"></span>
+          </button>
+        </div>
+      </header>
+
+      <div class="game-layout">
+        <aside id="leftPanel" class="game-side game-side--left" aria-label="剧本与队伍"></aside>
+
+        <main class="center-column">
+          <div id="boardWrap" class="board-wrap">
+            <div class="board-toolbar">
+              <div>
+                <small>栖雾宅 · 当前地图</small>
+                <b id="boardCaption">已发现 1 / 31 个房间</b>
+              </div>
+              <div class="board-legend" aria-label="地图图例">
+                <span><i class="legend-dot legend-dot--event"></i>事件</span>
+                <span><i class="legend-dot legend-dot--item"></i>物品</span>
+                <span><i class="legend-dot legend-dot--omen"></i>预兆</span>
+                <span><i class="legend-dot legend-dot--ritual"></i>仪式</span>
+              </div>
+            </div>
+            <div class="board-scroll" tabindex="0" aria-label="可横向滚动的宅邸地图">
+              <div id="mapBoard" class="map-board"></div>
+            </div>
+            <div id="boardTip" class="board-tip"></div>
+          </div>
+
+          <section class="bottom-dock" aria-label="记录与聊天">
+            <div class="dock-tabs">
+              <button type="button" class="dock-tab is-active" data-action="dock-tab" data-tab="log">
+                <span data-icon="scroll"></span> 宅邸记录
+              </button>
+              <button type="button" class="dock-tab" data-action="dock-tab" data-tab="chat">
+                <span data-icon="chat"></span> 队伍闲聊 <b id="chatCount">0</b>
+              </button>
+            </div>
+            <div id="logPanel" class="dock-panel">
+              <div id="logList" class="message-list"></div>
+            </div>
+            <div id="chatPanel" class="dock-panel hidden">
+              <div id="chatList" class="message-list message-list--chat"></div>
+              <form id="chatForm" class="chat-form" autocomplete="off">
+                <input id="chatInput" type="text" maxlength="240" placeholder="对队友说点什么…" aria-label="聊天消息" />
+                <button class="btn btn--ink btn--small" type="submit">发送</button>
+              </form>
+            </div>
+          </section>
+        </main>
+
+        <aside id="rightPanel" class="game-side game-side--right" aria-label="当前角色控制台"></aside>
+      </div>
+    </section>
+
+    <div id="modalRoot" class="modal-root" aria-live="polite"></div>
+    <div id="toastRoot" class="toast-root" aria-live="assertive"></div>
+    <div id="offlineCurtain" class="offline-curtain hidden">
+      <div class="offline-card paper-card">
+        <span class="wax-seal">断</span>
+        <h2>与房主的连接中断了</h2>
+        <p>座位仍保存在这台设备上。正在尝试重新连回房间…</p>
+        <div class="offline-loader"><i></i><i></i><i></i></div>
+        <button id="manualReconnect" class="btn btn--ink" type="button">立即重连</button>
+        <button id="returnHome" class="text-btn" type="button">回首页重新加入</button>
+      </div>
+    </div>
+
+    <script type="module" src="./client.js"></script>
+  </body>
+</html>
